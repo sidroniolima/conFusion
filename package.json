@@ -21,9 +21,9 @@
   "devDependencies": {
     "copyfonts": "copyfiles -f node_modules/font-awesom/fonts/* dist/fonts",
     "cssmin": "^0.4.3",
-    "grunt": "^1.0.2",
+    "grunt": "^1.6.1",
     "grunt-browser-sync": "^2.2.0",
-    "grunt-contrib-watch": "^1.0.0",
+    "grunt-contrib-watch": "^1.1.0",
     "grunt-sass": "^2.1.0",
     "htmlmin": "0.0.7",
     "imagemin": "imagemin img/* -o dist/img",
